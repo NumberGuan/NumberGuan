@@ -7,7 +7,7 @@
 
 **Full-stack developer · React, TypeScript, Node.js y PostgreSQL**
 
-Construyo productos web de punta a punta: modelo de datos, APIs, interfaces, procesos asíncronos y despliegue.
+Construyo productos web de punta a punta: modelo de datos, APIs, interfaces, procesos y despliegue.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tom%C3%A1s-ortellado-799547255/)
 [![Parcialitos](https://img.shields.io/badge/Parcialitos.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://parcialitos.com)
@@ -21,7 +21,7 @@ Construyo productos web de punta a punta: modelo de datos, APIs, interfaces, pro
 
 Soy estudiante de 4.º año de Ingeniería en Sistemas de Información en la UTN FRTL y trabajo desarrollando software full-stack en producción. En los últimos meses concentré mi trabajo en dos productos: una plataforma académica propia y un sistema industrial para trabajo de campo.
 
-Me interesa resolver el recorrido completo de un producto: entender el proceso real, diseñar la arquitectura, implementar frontend y backend, cuidar los datos y dejar una operación desplegable y mantenible. Tengo nivel de inglés B2/C1.
+Me interesa resolver el recorrido completo de un producto: entender el proceso real, diseñar la arquitectura, implementar frontend y backend, cuidar los datos y dejar una operación desplegable y mantenible. Tengo nivel de inglés B2.
 
 ## Trabajo reciente
 
